@@ -1,0 +1,9 @@
+country,code,nominal_v_1ph,nominal_v_3ph,freq_hz,max_vdrop_lighting_pct,max_vdrop_other_pct,rcd_ma
+Brazil,ABNT NBR 5410,127V / 220V,220V / 380V,60,4.0,4.0,30
+Argentina,AEA 90364,220V,380V,50,3.0,5.0,30
+Mexico,NOM-001-SEDE,127V,220V,60,3.0,5.0,30
+Colombia,RETIE / NTC 2050,120V,208V / 220V,60,3.0,5.0,30
+Chile,RIC / NCh Elec 4/2003,220V,380V,50,3.0,5.0,30
+Peru,CNE Utilización,220V,220V / 380V,60,2.5,4.0,30
+Uruguay,UTE Reglamento BT,230V,400V,50,3.0,5.0,30
+Spain (Reference),REBT ITC-BT,230V,400V,50,3.0,5.0,30

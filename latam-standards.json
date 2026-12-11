@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-11",
+  "source_academy": "https://cursalo.com/",
+  "standards": [
+    {
+      "country": "Brazil",
+      "code": "ABNT NBR 5410",
+      "nominal_v_1ph": "127V / 220V",
+      "nominal_v_3ph": "220V / 380V",
+      "freq_hz": 60,
+      "max_vdrop_lighting_pct": 4.0,
+      "max_vdrop_other_pct": 4.0,
+      "grounding_schemes": "TN-S, TN-C-S, TT, IT",
+      "rcd_ma": 30
+    },
+    {
+      "country": "Argentina",
+      "code": "AEA 90364",
+      "nominal_v_1ph": "220V",
+      "nominal_v_3ph": "380V",
+      "freq_hz": 50,
+      "max_vdrop_lighting_pct": 3.0,
+      "max_vdrop_other_pct": 5.0,
+      "grounding_schemes": "TT (residential), TN-S",
+      "rcd_ma": 30
+    },
+    {
+      "country": "Mexico",
+      "code": "NOM-001-SEDE",
+      "nominal_v_1ph": "127V",
+      "nominal_v_3ph": "220V",
+      "freq_hz": 60,
+      "max_vdrop_lighting_pct": 3.0,
+      "max_vdrop_other_pct": 5.0,
+      "grounding_schemes": "TN-S, TN-C-S (NEC-aligned)",
+      "rcd_ma": 30
+    },
+    {
+      "country": "Colombia",
+      "code": "RETIE / NTC 2050",
+      "nominal_v_1ph": "120V",
+      "nominal_v_3ph": "208V / 220V",
+      "freq_hz": 60,
+      "max_vdrop_lighting_pct": 3.0,
+      "max_vdrop_other_pct": 5.0,
+      "grounding_schemes": "TN-S, TN-C-S",
+      "rcd_ma": 30
+    },
+    {
+      "country": "Chile",
+      "code": "RIC / NCh Elec 4/2003",
+      "nominal_v_1ph": "220V",
+      "nominal_v_3ph": "380V",
+      "freq_hz": 50,
+      "max_vdrop_lighting_pct": 3.0,
+      "max_vdrop_other_pct": 5.0,
+      "grounding_schemes": "TT, TN-S",
+      "rcd_ma": 30
+    },
+    {
+      "country": "Peru",
+      "code": "CNE Utilización",
+      "nominal_v_1ph": "220V",
+      "nominal_v_3ph": "220V / 380V",
+      "freq_hz": 60,
+      "max_vdrop_lighting_pct": 2.5,
+      "max_vdrop_other_pct": 4.0,
+      "grounding_schemes": "TT, IT (220V delta), TN-S",
+      "rcd_ma": 30
+    },
+    {
+      "country": "Uruguay",
+      "code": "UTE Reglamento BT",
+      "nominal_v_1ph": "230V",
+      "nominal_v_3ph": "400V",
+      "freq_hz": 50,
+      "max_vdrop_lighting_pct": 3.0,
+      "max_vdrop_other_pct": 5.0,
+      "grounding_schemes": "TT, TN-S",
+      "rcd_ma": 30
+    },
+    {
+      "country": "Spain (Reference)",
+      "code": "REBT ITC-BT",
+      "nominal_v_1ph": "230V",
+      "nominal_v_3ph": "400V",
+      "freq_hz": 50,
+      "max_vdrop_lighting_pct": 3.0,
+      "max_vdrop_other_pct": 5.0,
+      "grounding_schemes": "TT (public grid), TN-S",
+      "rcd_ma": 30
+    }
+  ],
+  "copper_pvc_70c_method_b1": [
+    {
+      "section_mm2": 1.5,
+      "ampacity_2cond_a": 17.5,
+      "ampacity_3cond_a": 15.5,
+      "typical_breaker_a": 10
+    },
+    {
+      "section_mm2": 2.5,
+      "ampacity_2cond_a": 24.0,
+      "ampacity_3cond_a": 21.0,
+      "typical_breaker_a": 16
+    },
+    {
+      "section_mm2": 4.0,
+      "ampacity_2cond_a": 32.0,
+      "ampacity_3cond_a": 28.0,
+      "typical_breaker_a": 25
+    },
+    {
+      "section_mm2": 6.0,
+      "ampacity_2cond_a": 41.0,
+      "ampacity_3cond_a": 36.0,
+      "typical_breaker_a": 32
+    },
+    {
+      "section_mm2": 10.0,
+      "ampacity_2cond_a": 57.0,
+      "ampacity_3cond_a": 50.0,
+      "typical_breaker_a": 50
+    },
+    {
+      "section_mm2": 16.0,
+      "ampacity_2cond_a": 76.0,
+      "ampacity_3cond_a": 68.0,
+      "typical_breaker_a": 63
+    },
+    {
+      "section_mm2": 25.0,
+      "ampacity_2cond_a": 101.0,
+      "ampacity_3cond_a": 89.0,
+      "typical_breaker_a": 80
+    },
+    {
+      "section_mm2": 35.0,
+      "ampacity_2cond_a": 125.0,
+      "ampacity_3cond_a": 110.0,
+      "typical_breaker_a": 100
+    },
+    {
+      "section_mm2": 50.0,
+      "ampacity_2cond_a": 151.0,
+      "ampacity_3cond_a": 134.0,
+      "typical_breaker_a": 125
+    },
+    {
+      "section_mm2": 70.0,
+      "ampacity_2cond_a": 192.0,
+      "ampacity_3cond_a": 171.0,
+      "typical_breaker_a": 160
+    },
+    {
+      "section_mm2": 95.0,
+      "ampacity_2cond_a": 232.0,
+      "ampacity_3cond_a": 207.0,
+      "typical_breaker_a": 200
+    },
+    {
+      "section_mm2": 120.0,
+      "ampacity_2cond_a": 269.0,
+      "ampacity_3cond_a": 239.0,
+      "typical_breaker_a": 250
+    }
+  ]
+}
